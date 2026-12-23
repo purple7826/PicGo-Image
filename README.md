@@ -1,2 +1,2 @@
 # PicGo-Image
-Images
+Update images with PicGo , use as cloud server
